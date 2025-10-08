@@ -1,18 +1,14 @@
 # 🤖 AI PDF Extractor with Google Gemini
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![Streamlit](https://img.shields.io/badge/streamlit-1.29.0-FF4B4B.svg)](https://streamlit.io)
-[![Google Gemini](https://img.shields.io/badge/Google-Gemini_2.5-4285F4.svg)](https://ai.google.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gemini-pdf-extractor-kwsnfw8xpzpn7pax2gavyf.streamlit.app/)
 
-> **Ultra-modern AI-powered PDF extraction tool with 2025 glassmorphism UI design**
+## 🌐 Live Demo
 
-Extract text, generate intelligent summaries, and analyze PDF documents using Google Gemini AI — completely free!
+**🚀 Try it now:** [https://gemini-pdf-extractor-kwsnfw8xpzpn7pax2gavyf.streamlit.app/](https://gemini-pdf-extractor-kwsnfw8xpzpn7pax2gavyf.streamlit.app/)
 
-![AI PDF Extractor](https://img.shields.io/badge/Status-Production_Ready-success)
+No installation required! Upload a PDF and experience AI-powered analysis instantly.
 
 ---
-
 ## ✨ Key Features
 
 | Feature | Description |
